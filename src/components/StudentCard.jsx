@@ -38,7 +38,7 @@ function StudentCard({ etudiant, onSupprimer, onModifier }) {
         >
           Contacter
         </button>
-        <button className="btn" onClick={() => onModifier(etudiant.id)}>
+        <button className="btn" onClick={() => onModifier(etudiant)}>
           Modifier
         </button>
         <button className="btn btn-danger" onClick={() => onSupprimer(etudiant.id)}>

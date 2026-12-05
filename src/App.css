@@ -52,3 +52,15 @@
   color: #666;
   font-size: 16px;
 }
+.add-bar {
+  display: flex;
+  justify-content: center;
+  padding: 16px 20px 0;
+}
+.btn-hide {
+  background: #888;
+}
+
+.btn-hide:hover {
+  background: #666;
+}
